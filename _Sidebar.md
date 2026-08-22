@@ -1,4 +1,4 @@
-**ChristCraft Wiki**
+### **ChristCraft Wiki**
 
 > "abhor what is wicked" - Romans 12:9, _New World Translation_
 
