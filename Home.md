@@ -1,6 +1,6 @@
 # ChristCraft
 
-ChristCraft is a Fabric mod for Minecraft that removes undead and spiritism-themed mobs from vanilla gameplay, replacing them with alternative mob spawns, plus a resource pack that rethemes potions, enchanting, and more.
+ChristCraft is a Fabric mod for Minecraft that removes undead and spiritism-themed mobs from vanilla gameplay, replacing them with alternative mob spawns, plus a resource pack that renames potions, enchanting, and more.
 
 ## Pages
 
