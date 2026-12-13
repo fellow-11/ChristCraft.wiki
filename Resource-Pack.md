@@ -6,6 +6,7 @@
 * Zoglin = Dirty Hoglin
 * Husk = Sandy Player
 * Drowned = Soggy Player
+* Frostbite = Freezing Player
 * Phantom = Megabat
 * Phantom Membrane = Megabat Wing
 * Witch = Drink Dealer
@@ -54,6 +55,7 @@
 * Weakness = Lactic Acid Build-Up
 * Weaving = Spider Webs
 * Wind Charged = Compressed Air
+* Freezing = Freezing Drink
 
 ## Enchanting
 * Enchanting Table = Upgrading Table
@@ -84,6 +86,7 @@
 * Wither Skeleton Wall Skull = Coal Wall Head
 * Skeleton Skull = Quartz Head
 * Skeleton Wall Skull = Quartz Wall Head
+* Chiseled Soulshale = Chiseled Deepshale
 
 ## Status Effects
 * Bad Omen = Bad Curry
@@ -93,14 +96,18 @@
 * Unluck = Decreased Probablility
 * Slow Falling = Paper Airplane
 * Water Breathing = Scuba gear
-* Raid horn subtitle = "Raid horn blares"
 
 ## Advancements
 * Arbalistic: "Meep five unique mobs with one crossbow shot"
 * Blowback: "Meep a Breeze with a deflected Breeze-shot Wind Charge"
 * Kill a Mob: "Meep any hostile monster"
 * Kill All Mobs: "Meep one of every hostile monster"
-* Kill a Mob Near a Sculk Catalyst: "Meep a mob near a Sculk Catalyst"
+* It Spreads: "Meep a mob near a Sculk Catalyst"
 * Sniper Duel: "Meep a Skeleton from at least 50 meters away"
 * Two Birds, One Arrow: "Meep two Phantoms with a piercing Arrow"
 * Voluntary Exile: "Meep a raid captain. Maybe consider staying away from villages for the time being..."
+* What Goes Around Comes Around: "Meep a Freezing Player using an Ice Ball"
+
+## Misc.
+* (Subtitle) Raid horn subtitle = "Raid horn blares"
+* (Biome) Soul Sand Valley = Nether Sand Valley
