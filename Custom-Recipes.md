@@ -51,6 +51,10 @@
 ### Bone
 <img width="472" height="224" alt="bone" src="https://github.com/user-attachments/assets/f66df274-f715-4205-8117-823cc0461ec0" />
 
+### Ice Ball
+<img width="472" height="224" alt="ice_ball" src="https://github.com/user-attachments/assets/e5da1621-eb66-4c0f-9449-d242436b1eeb" />
+
+
 ### Rotten Flesh
 <img width="472" height="224" alt="rotten_flesh_1" src="https://github.com/user-attachments/assets/21281731-78f5-4696-b24e-c8cfb1319cd8" />
 <img width="472" height="224" alt="rotten_flesh_2" src="https://github.com/user-attachments/assets/3c6354a7-6aa7-45be-8cd5-9445ecfdae91" />
